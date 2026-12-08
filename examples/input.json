@@ -1,0 +1,37 @@
+{
+  "series": [
+    {
+      "id": "a",
+      "published": true,
+      "title": "Cedar Grove",
+      "description": "ceramic kiln repair"
+    },
+    {
+      "id": "b",
+      "published": true,
+      "title": "Burnished Clay",
+      "description": "ceramic kiln repair"
+    },
+    {
+      "id": "d",
+      "published": true,
+      "title": "Glazed Pots",
+      "description": "ceramic kiln repair"
+    },
+    {
+      "id": "c",
+      "published": false,
+      "title": "Cedar Grov",
+      "description": "ceramic kiln repair"
+    },
+    {
+      "id": "e",
+      "published": true,
+      "title": "Night Recordings",
+      "description": "audio field synthesis"
+    }
+  ],
+  "query": "Cedar Grov",
+  "page": 1,
+  "page_size": 2
+}
